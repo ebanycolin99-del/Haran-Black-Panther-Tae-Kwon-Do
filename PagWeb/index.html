@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Taekwondo Haran Black Panthers – Escuela de artes marciales. Clases para niños, jóvenes y adultos. Disciplina, fuerza y carácter." />
+  <title>Haran Black Panthers Taekwondo</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome para iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-accent">HARAN</span> BLACK PANTHERS
+        <small>TAEKWONDO</small>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">Nosotros</a>
+        <a href="#gallery" class="nav-link">Galería</a>
+        <a href="#schedule" class="nav-link">Horarios</a>
+        <a href="#contact" class="nav-link">Contacto</a>
+        <a href="#contact" class="nav-link nav-cta">Únete</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO / CARRUSEL ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-slides">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" style="background-image: url('hero1.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Escuela de Taekwondo</p>
+          <h1 class="slide-title">HARAN<br /><span>BLACK PANTHERS</span></h1>
+          <p class="slide-sub">Domina el arte. Eleva tu mente. Trasciende tus límites.</p>
+          <a href="#contact" class="btn btn-primary">Únete a la clase</a>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide" style="background-image: url('hero2.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Entrenamiento de élite</p>
+          <h1 class="slide-title">FORJA TU<br /><span>CARÁCTER</span></h1>
+          <p class="slide-sub">Técnica, disciplina y pasión en cada sesión.</p>
+          <a href="#schedule" class="btn btn-primary">Ver Horarios</a>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide" style="background-image: url('hero3.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Comunidad</p>
+          <h1 class="slide-title">UNA FAMILIA<br /><span>SIN LÍMITES</span></h1>
+          <p class="slide-sub">Clases para niños, jóvenes y adultos de todos los niveles.</p>
+          <a href="#about" class="btn btn-primary">Conócenos</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controles carrusel -->
+    <button class="hero-prev" id="heroPrev" aria-label="Slide anterior">&#10094;</button>
+    <button class="hero-next" id="heroNext" aria-label="Slide siguiente">&#10095;</button>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- ========== SOBRE NOSOTROS ========== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quiénes Somos</span>
+        <h2 class="section-title">Sobre Nosotros</h2>
+        <p class="section-desc">Más de 10 años formando campeones dentro y fuera del tatami.</p>
+      </div>
+      <div class="about-cards">
+        <!-- Misión -->
+        <div class="about-card">
+          <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>Nuestra Misión</h3>
+          <p>Desarrollar habilidades físicas y valores humanos a través de la práctica del Taekwondo, creando atletas
+            íntegros, disciplinados y seguros de sí mismos.</p>
+        </div>
+        <!-- Visión -->
+        <div class="about-card">
+          <div class="card-icon"><i class="fa-solid fa-eye"></i></div>
+          <h3>Nuestra Visión</h3>
+          <p>Ser la escuela de artes marciales de referencia en la región, reconocida por la excelencia técnica, la
+            inclusión y el impacto positivo en la comunidad.</p>
+        </div>
+        <!-- Metodología -->
+        <div class="about-card">
+          <div class="card-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h3>Lo Que Hacemos</h3>
+          <p>Combinamos técnica tradicional coreana con metodologías modernas de entrenamiento: calentamiento funcional,
+            trabajo de poomsae, sparring controlado y preparación mental.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERÍA ========== -->
+  <section id="gallery" class="gallery section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">En Acción</span>
+        <h2 class="section-title">Galería</h2>
+        <p class="section-desc">Momentos reales dentro del dojang.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall">
+          <img src="WhatsApp Image 2026-04-20 at 22.14.17.jpeg"
+            alt="Equipo Haran Black Panthers Taekwondo" loading="lazy" />
+          <div class="gallery-overlay"><span>Nuestro Equipo</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="WhatsApp2.jpeg"
+            alt="Entrenamiento grupal Haran Black Panthers" loading="lazy" />
+          <div class="gallery-overlay"><span>Entrenamiento</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="WhatsApp3.jpeg"
+            alt="Haran Black Panthers en campo de lava" loading="lazy" />
+          <div class="gallery-overlay"><span>Comunidad</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="WhatsApp2.jpeg"
+            alt="Clases grupales de Taekwondo" loading="lazy" />
+          <div class="gallery-overlay"><span>Clases Grupales</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="WhatsApp3.jpeg"
+            alt="Salida especial del equipo" loading="lazy" />
+          <div class="gallery-overlay"><span>Eventos Especiales</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="WhatsApp Image 2026-04-20 at 22.14.17.jpeg"
+            alt="Cinturones negros Haran Black Panthers" loading="lazy" />
+          <div class="gallery-overlay"><span>Cinturones Negros</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIOS ========== -->
+  <section id="testimonials" class="testimonials section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Opiniones</span>
+        <h2 class="section-title">Lo que dicen nuestros alumnos</h2>
+        <p class="section-desc">Historias reales de transformación.</p>
+      </div>
+      <!-- Carrusel de testimonios – se llena dinámicamente desde app.js -->
+      <div class="testimonials-carousel" id="testimonialsCarousel">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Las tarjetas se insertan via JS (fetch desde JSON) -->
+          <!-- Placeholder mientras carga -->
+          <div class="testimonial-loading" id="testimonialsLoading">
+            <i class="fa-solid fa-spinner fa-spin"></i> Cargando opiniones…
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="tPrev" aria-label="Anterior">&#10094;</button>
+          <div class="carousel-dots" id="tDots"></div>
+          <button class="carousel-btn" id="tNext" aria-label="Siguiente">&#10095;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HORARIOS Y UBICACIÓN ========== -->
+  <section id="schedule" class="schedule section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Planifica tu semana</span>
+        <h2 class="section-title">Horarios y Ubicación</h2>
+        <p class="section-desc">Encuentra el horario ideal para tu nivel.</p>
+      </div>
+      <div class="schedule-layout">
+        <!-- Tabla de horarios -->
+        <div class="schedule-table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Nivel</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Jueves</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="belt belt-white">Pequeños Tigres</span></td>
+                <td>5:00 – 6:30 PM</td>
+                <td>5:00 – 6:30 PM</td>
+                <td>5:00 – 6:30 PM</td>
+              </tr>
+              <tr>
+                <td><span class="belt belt-green">Principiantes / Avanzados</span></td>
+                <td>6:30 – 7:30 PM</td>
+                <td>6:30 – 7:30 PM</td>
+                <td>6:30 – 7:30 PM</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Mapa embebido – reemplaza el src con tu dirección real -->
+        <div class="map-wrap">
+          <iframe id="locationMap" title="Ubicación de Haran Black Panthers Taekwondo"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.5!2d-99.5949033!3d19.3563116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d275f55492f3bf%3A0x9387e96ce433705e!2sTAEKWONDO%20HARAN%20BLACK%20PANTHERS!5e0!3m2!1ses!2smx!4v1"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <p class="map-note"><i class="fa-solid fa-location-dot"></i> P.º de los Sauces, Conj. Los Sauces, Toluca de
+            Lerdo, Méx. · Tel: 722 666 2347</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACTO ========== -->
+  <section id="contact" class="contact section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hablemos</span>
+        <h2 class="section-title">Contáctanos</h2>
+        <p class="section-desc">Primera clase gratis. Sin compromisos.</p>
+      </div>
+      <div class="contact-layout">
+        <!-- Formulario -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono *</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="55 1234 5678" required />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4"
+              placeholder="¿Tienes alguna pregunta o quieres agendar una clase de prueba?"></textarea>
+          </div>
+          <div class="form-status" id="formStatus"></div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+            </button>
+            <!-- Botón WhatsApp sección -->
+            <a href="https://wa.me/7226798321?text=Hola%2C%20me%20interesa%20información%20sobre%20las%20clases%20de%20Haran%20Black%20Panthers%20Taekwondo."
+              class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" id="waContactBtn">
+              <i class="fa-brands fa-whatsapp"></i> Escríbenos por WhatsApp
+            </a>
+          </div>
+        </form>
+
+        <!-- Info de contacto -->
+        <div class="contact-info">
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Dirección</strong>
+              <p>Paseo de los Sauces 89-102, C.P. 50210<br />Toluca de Lerdo, Estado de México</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Teléfono / WhatsApp</strong>
+              <p>722 679 8321</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Correo</strong>
+              <p>lauraesther.resendiz@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong>Horario de Oficina</strong>
+              <p>Lunes a Viernes: 3:00 – 9:00 PM<br />Sábados: 8:00 AM – 1:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-accent">HARAN</span> BLACK PANTHERS TAEKWONDO
+        <p>Disciplina. Respeto. Excelencia.</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/1CkQYS1Cxr/" target="_blank" rel="noopener noreferrer"
+          aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/haranblack_panthers09?igsh=NjJucTRob2oxcmxi" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/7226798321" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://youtube.com/@haranblackpanthers" target="_blank" rel="noopener noreferrer"
+          aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Haran Black Panthers Taekwondo. Todos los derechos
+        reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ========== BOTÓN FLOTANTE WHATSAPP ========== -->
+  <a href="https://wa.me/7226798321?text=Hola%2C%20me%20interesa%20información%20sobre%20las%20clases%20de%20Haran%20Black%20Panthers%20Taekwondo."
+    class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp flotante" id="waFloat">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-tooltip">¡Escríbenos!</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
